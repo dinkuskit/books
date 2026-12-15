@@ -53,6 +53,9 @@ Outer workflows never insert, update, or delete ledger rows directly.
 
 ## Status
 
-Charter & scaffold boundary locked (`0.0.0`). Runtime TypeScript modules land in
-`src/ledger/` when GrillTrack Cycle 2A (`Core Double-Entry Ledger, Chart of
-Accounts & Bank/Multi-Processor Reconciliation Kernel`) is grilled and locked.
+Charter & scaffold boundary locked (`0.0.0`). The initial kernel slice lands
+in `src/ledger/` (`money.ts`, `journal.ts`, `reconcile.ts`, exported through
+`index.ts`): integer-cent Money, balanced journal validation, and pure
+payout/settlement reconciliation. Persistence, chart of accounts, and the
+remaining GrillTrack Cycle 2A (`Core Double-Entry Ledger, Chart of Accounts &
+Bank/Multi-Processor Reconciliation Kernel`) scope stay pending.
